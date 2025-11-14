@@ -1,0 +1,2 @@
+mp_free_armor 2; mp_startmoney 999999; mp_maxmoney 999999; mp_warmup_offline_enabled true; mp_warmuptime_all_players_connected 999999; mp_warmuptime 99999; mp_warmup_start; sv_airaccelerate 101;
+mp_free_armor 0; mp_startmoney 800; mp_maxmoney 16000; bot_kick; mp_freezetime 12; mp_overtime_enable true; mp_warmup_end; mp_restartgame 1; 
